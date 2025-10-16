@@ -1,0 +1,134 @@
+.grid {
+    position: relative;
+}
+
+.grid .masonry {
+    position: relative;
+}
+
+.grid .inner {
+    --pxl-width: 33.333333%;
+    display: flex;
+    flex-wrap: wrap;
+    margin-inline: calc(-1 * (var(--pxl-spacing-inline) / 2));
+    row-gap: var(--pxl-spacing-block);
+}
+
+.grid .item {
+    flex: 0 1 calc(var(--pxl-width));
+    max-width: calc(var(--pxl-width));
+    padding-inline: calc(var(--pxl-spacing-inline) / 2);
+}
+
+.grid .sizer {
+    z-index: -1;
+    pointer-events: none;
+}
+.pagination,
+.woocommerce-pagination {
+    width: 100%;
+    margin-top: 100px;
+}
+
+@media (max-width: 767px) {
+    .pagination,
+    .woocommerce-pagination {
+        margin-top: 85px;
+    }
+}
+
+.pagination .inner,
+.woocommerce-pagination .inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.pagination .inner .page-numbers,
+.woocommerce-pagination .inner .page-numbers {
+    position: relative;
+    --pxl-box-size: 46px;
+    border-radius: 50%;
+    min-width: var(--pxl-box-size);
+    width: var(--pxl-box-size);
+    height: var(--pxl-box-size);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #252525;
+    background-color: #FFF;
+    font-weight: 600;
+    line-height: 1;
+    transition: all .3s linear;
+    border: thin solid #EBEBEB;
+    text-transform: uppercase;
+    border-radius: 4px;
+}
+
+.pagination .inner .page-numbers .next,
+.pagination .inner .page-numbers .prev,
+.woocommerce-pagination .inner .page-numbers .next,
+.woocommerce-pagination .inner .page-numbers .prev {
+    min-width: 100px;
+}
+
+.pagination .inner .page-numbers .current,
+.pagination .inner .page-numbers .dots,
+.woocommerce-pagination .inner .page-numbers .current,
+.woocommerce-pagination .inner .page-numbers .dots {
+    cursor: not-allowed;
+}
+
+.pagination .inner .page-numbers:hover,
+.pagination .inner .page-numbers.current,
+.woocommerce-pagination .inner .page-numbers:hover,
+.woocommerce-pagination .inner .page-numbers.current {
+    color: #FFF;
+    background-color: #252525;
+    border-color: #252525;
+}
+.woocommerce-pagination {
+    margin-top: 80px;
+}
+
+.woocommerce-pagination .inner .page-numbers .prev svg {
+    transform: scaleX(-1);
+}
+
+.woocommerce-pagination .inner .page-numbers .next,
+.woocommerce-pagination .inner .page-numbers .prev {
+    min-width: auto;
+}
+.load-more {
+    margin-top: 100px;
+}
+
+@media (max-width: 767px) {
+    .load-more {
+        margin-top: 85px;
+    }
+}
+
+.load-more .inner {
+    display: flex;
+    justify-content: center;
+}
+
+.load-more .button .button {
+    --pxl-background-color: #252525;
+    height: 46px;
+    color: #252525;
+    font-family: "Open Sans";
+    text-transform: capitalize;
+    padding-inline: 32px;
+    border-radius: 4px;
+    border: thin solid #EBEBEB;
+    background-color: #FFF;
+}
+
+.load-more .button .button:hover {
+    color: #FFF;
+    border-color: #252525;
+}

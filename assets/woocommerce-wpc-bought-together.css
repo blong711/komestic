@@ -1,0 +1,332 @@
+/**
+ * WooCommerce WPC Bought Together Styles
+ * Converted from SCSS to CSS
+ */
+
+/* === PRODUCT BOUGHT TOGETHER === */
+.product-bought-together .woobt-heading {
+    color: #000;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 45px;
+}
+
+/* === WOOBT WRAP === */
+.woobt-wrap .woobt-products {
+    margin-bottom: 45px;
+    border: none;
+}
+
+.woobt-wrap .woobt-products .woobt-product {
+    padding: 0;
+    border: none;
+    display: flex;
+    gap: 20px;
+    align-items: start;
+}
+
+@media (min-width: 768px) {
+    .woobt-wrap .woobt-products .woobt-product {
+        flex-direction: row;
+        text-align: start;
+    }
+    
+    .woobt-wrap .woobt-products .woobt-product > div {
+        padding: 0 !important;
+        width: auto !important;
+        flex-basis: auto !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .woobt-wrap .woobt-products .woobt-product {
+        flex-wrap: wrap;
+    }
+}
+
+.woobt-wrap .woobt-products .woobt-product + .woobt-product {
+    margin-top: 37px;
+}
+
+/* Product Choose Checkbox */
+.woobt-wrap .woobt-products .woobt-product .woobt-choose {
+    flex: 0 0 14px !important;
+    padding: 0;
+    align-self: center;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-choose input {
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    margin: 0;
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-choose .checkmark {
+    cursor: pointer;
+    width: 100%;
+    height: 14px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    border: thin solid #000000;
+    border-radius: 2px;
+    background-color: transparent;
+    color: #FFF;
+    transition: background-color 0.3s linear;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-choose .checkmark:has(input:checked) {
+    background-color: #FD5900;
+    border-color: #FD5900;
+}
+
+@media (max-width: 767px) {
+    .woobt-wrap .woobt-products .woobt-product .woobt-choose {
+        align-self: start;
+    }
+}
+
+/* Product Thumbnail */
+.woobt-wrap .woobt-products .woobt-product .woobt-thumb {
+    flex: 0 1 129px !important;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 0;
+}
+
+@media (max-width: 767px) {
+    .woobt-wrap .woobt-products .woobt-product .woobt-thumb {
+        flex: 1 1 129px !important;
+    }
+    
+    .woobt-wrap .woobt-products .woobt-product .woobt-thumb img {
+        width: 100%;
+    }
+}
+
+/* Product Content */
+.woobt-wrap .woobt-products .woobt-product .woobt-content {
+    flex: 1 1 auto;
+    padding: 0;
+}
+
+@media (max-width: 767px) {
+    .woobt-wrap .woobt-products .woobt-product .woobt-content {
+        flex: 1 1 100%;
+    }
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-title {
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.42857;
+    margin-bottom: 8px;
+}
+
+/* Product Price */
+.woobt-wrap .woobt-products .woobt-product .woobt-price {
+    margin-bottom: 8px;
+    display: inline-flex;
+    flex-direction: column;
+    width: auto;
+    max-width: none;
+    text-align: start;
+    gap: 6px;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new {
+    flex-wrap: wrap;
+    font-family: var(--font-primary);
+    color: rgba(28, 28, 28, 0.6);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    display: inline-flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 6px;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori del,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori ins,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new del,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new ins {
+    color: rgba(0, 0, 0, 0.6);
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    opacity: 1;
+    padding: 0;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori del,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new del {
+    text-decoration: line-through solid currentColor;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori ins,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new ins {
+    color: #FD5900;
+    padding: 0;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori .price.price--sale,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new .price.price--sale {
+    color: #FD5900;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori .price.price--normal,
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new .price.price--normal {
+    color: #000;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori .price.price--old {
+    position: relative;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-ori .price.price--old::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 0.1px;
+    background-color: rgba(0, 0, 0, 1.0);
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new {
+    color: #FD5900;
+}
+
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new .price.price--normal > span:not(.amount),
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new .price.price--sale > span:not(.amount),
+.woobt-wrap .woobt-products .woobt-product .woobt-price.woobt-price-new .price.price--old > span:not(.amount) {
+    display: none;
+}
+
+/* Product Variations */
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form {
+    width: fit-content;
+}
+
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form .woovr-variations {
+    padding: 0;
+}
+
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form .woovr-variation {
+    margin: 0;
+    background-color: transparent;
+}
+
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form .woovr-variation .woovr-variation-selector {
+    padding: 0;
+}
+
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form .nice-select {
+    height: 44px;
+    border-radius: 24px;
+    border: thin solid #EBEBEB;
+    color: #252525;
+    font-size: 16px;
+    line-height: 1.5;
+    gap: 5px;
+    padding-inline: 13px;
+    min-width: 121px;
+    justify-content: center;
+}
+
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form .nice-select::after {
+    font-size: 6px;
+    color: #000;
+    width: auto;
+    height: auto;
+}
+
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form .nice-select .list {
+    border-radius: 0 0 24px 24px;
+}
+
+.woobt-wrap .woobt-products .woobt-product .wpc_variations_form .nice-select.open {
+    border-radius: 24px 24px 0 0;
+}
+
+/* === WOOBT SUMMARY === */
+.woobt-wrap .woobt-summary .woobt-additional,
+.woobt-wrap .woobt-summary .woobt-alert {
+    display: none !important;
+}
+
+.woobt-wrap .woobt-summary .pxl-woobt-price {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0;
+    margin-bottom: 27px;
+    color: #000;
+    font-family: var(--font-primary);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.woobt-wrap .woobt-summary .pxl-woobt-price .price {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--font-primary);
+    margin: 0;
+    line-height: 1.6;
+    color: inherit !important;
+}
+
+.woobt-wrap .woobt-summary .pxl-woobt-price .price.price--old {
+    color: #C9C9C9 !important;
+    text-decoration-line: line-through;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.woobt-wrap .woobt-summary .pxl-woobt-price .price.price--regular {
+    color: #FD5900 !important;
+    font-weight: 600;
+}
+
+/* Add to Cart Button */
+.woobt-wrap .woobt-summary .woobt-form .pxl-button.single_add_to_cart_button {
+    --pxl-background-color: #1F1F1F;
+    width: 100%;
+    height: 52px;
+    border-radius: 6px;
+    background-color: #FD5900;
+    color: #FFF;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 1;
+    display: flex;
+    gap: 10px;
+}
+
+.woobt-wrap .woobt-summary .woobt-form .pxl-button.single_add_to_cart_button .pxl-woobt-total,
+.woobt-wrap .woobt-summary .woobt-form .pxl-button.single_add_to_cart_button svg {
+    position: relative;
+}
+
+.woobt-wrap .woobt-summary .woobt-form .pxl-button.single_add_to_cart_button.woobt-disabled {
+    cursor: not-allowed;
+    background-color: #AFAFAF;
+    border-color: #AFAFAF;
+}

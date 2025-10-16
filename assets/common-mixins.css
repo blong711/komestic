@@ -1,0 +1,406 @@
+/* CSS Utility Classes - Converted from SCSS Mixins */
+
+/* Border Radius Utilities */
+.border-radius-5 {
+    border-radius: 5px;
+}
+
+.border-radius-10 {
+    border-radius: 10px;
+}
+
+.border-radius-15 {
+    border-radius: 15px;
+}
+
+.border-radius-20 {
+    border-radius: 20px;
+}
+
+.border-radius-50 {
+    border-radius: 50%;
+}
+
+/* Box Shadow Utilities */
+.box-shadow-sm {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+.box-shadow-md {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+}
+
+.box-shadow-lg {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+}
+
+/* Transform Utilities */
+.transform-center {
+    transform: translate(-50%, -50%);
+}
+
+.transform-rotate-45 {
+    transform: rotate(45deg);
+}
+
+.transform-rotate-90 {
+    transform: rotate(90deg);
+}
+
+.transform-rotate-180 {
+    transform: rotate(180deg);
+}
+
+/* Transition Utilities */
+.transition-all {
+    transition: all 0.3s ease;
+}
+
+.transition-fast {
+    transition: all 0.15s ease;
+}
+
+.transition-slow {
+    transition: all 0.5s ease;
+}
+
+.transition-transform {
+    transition: transform 0.3s ease;
+}
+
+.transition-opacity {
+    transition: opacity 0.3s ease;
+}
+
+/* Animation Utilities */
+.animation-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.animation-slide-up {
+    animation: slideUp 0.5s ease-out;
+}
+
+.animation-bounce {
+    animation: bounce 1s infinite;
+}
+
+/* Flexbox Utilities */
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex-around {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Round Box Utility */
+.round-box {
+    border-radius: 50%;
+    min-width: var(--pxl-box-size);
+    width: var(--pxl-box-size);
+    height: var(--pxl-box-size);
+}
+
+/* Underline Utility */
+.underline {
+    --pxl-height: 1px;
+    position: relative;
+    background-color: transparent;
+}
+
+.underline::after {
+    content: '';
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: var(--pxl-height);
+    transform: scaleX(1);
+    transform-origin: right center;
+    background-color: currentColor;
+}
+
+.underline:hover::after {
+    animation: linkUnderlineSlideRevert .5s ease forwards;
+    -webkit-animation: linkUnderlineSlideRevert .5s ease forwards;
+}
+/* Hover Underline Slide Utility */
+.hover-underline-slide {
+    --pxl-height: 1px;
+    position: relative;
+    display: inline;
+    color: inherit;
+    background-image: linear-gradient(
+        transparent calc(100% - var(--pxl-height)),
+        currentcolor 0
+    );
+    background-size: 0% 100%;
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    transition:
+        background-size 0.3s linear,
+        background-position 0s linear 0.3s,
+        color 0.3s,
+        background-color 0.3s;
+}
+
+.hover-underline-slide:hover,
+.hover-underline-slide.active {
+    background-size: 100% 100%;
+    background-position: right bottom;
+}
+
+.hover-underline-slide:not(:hover) {
+    background-size: 0% 100%;
+    background-position: left bottom;
+}
+/* Reveal Circle Background Utility */
+.reveal-circle-background {
+    position: relative;
+    overflow: hidden;
+}
+
+.reveal-circle-background::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    background-color: var(--pxl-background-color);
+    clip-path: circle(0% at 50% 50%);
+    pointer-events: none;
+    transition: clip-path .3s linear;
+    z-index: 0;
+}
+
+.reveal-circle-background:hover::after {
+    clip-path: circle(100% at 50% 50%);
+}
+/* Motion Scale Icon Utility */
+.motion-scale-icon {
+    --motion-color: #6A3D2D;
+    --motion-padding-left: 34px;
+}
+
+.motion-scale-icon .button__icon {
+    transition: transform .3s ease;
+}
+
+.motion-scale-icon .button__icon--main {
+    right: 0;
+    transform-origin: right center;
+    transform: translateY(-50%);
+}
+
+.motion-scale-icon .button__icon--copy {
+    left: 0;
+    transform-origin: left center;
+    transform: translateY(-50%) scale(0);
+}
+
+.motion-scale-icon:hover {
+    background-color: transparent;
+    color: var(--motion-color);
+}
+
+.motion-scale-icon:hover .button__text {
+    padding-right: 0;
+    padding-left: var(--motion-padding-left);
+}
+
+.motion-scale-icon:hover .button__icon--main {
+    transform: translateY(-50%) scale(0);
+}
+
+.motion-scale-icon:hover .button__icon--copy {
+    transform: translateY(-50%) scale(1);
+}
+/* Reveal Icon Utility */
+.reveal-icon .button__icon,
+.reveal-icon .icon {
+    position: relative;
+}
+
+.reveal-icon .button__icon--main,
+.reveal-icon .icon--main {
+    transition-delay: .15s;
+    transform-origin: right top;
+    transform: scale(1);
+    transition: transform .3s ease;
+}
+
+.reveal-icon .button__icon--copy,
+.reveal-icon .icon--copy {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transform: scale(0);
+    transition-delay: 0s;
+    transform-origin: left bottom;
+    transition: transform .3s ease;
+}
+
+.reveal-icon:hover .button__icon--main,
+.reveal-icon:hover .icon--main {
+    transform: scale(0);
+    transition-delay: 0s;
+}
+
+.reveal-icon:hover .button__icon--copy,
+.reveal-icon:hover .icon--copy {
+    transform: scale(1);
+    transition-delay: .15s;
+}
+/* Box Close Utility */
+.box-close {
+    position: relative;
+    display: flex;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: #FFF;
+    background-color: var(--color-primary);
+}
+
+.box-close::before,
+.box-close::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 22px;
+    height: 2px;
+    background-color: currentColor;
+    transition: transform .3s ease;
+    border-radius: 10px;
+}
+
+.box-close::before {
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.box-close::after {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.box-close:hover::before,
+.box-close:focus::before {
+    transform: translate(-50%, -50%) rotate(0);
+}
+
+.box-close:hover::after,
+.box-close:focus::after {
+    transform: translate(-50%, -50%) rotate(0);
+}
+/* Absolute Center Utility */
+.absolute-center {
+    --pxl-translate-x: -50%;
+    --pxl-translate-y: -50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(var(--pxl-translate-x), var(--pxl-translate-y));
+}
+/* Hover Zoom In Utility */
+.hover-zoom-in {
+    overflow: hidden;
+}
+
+.hover-zoom-in img {
+    transition: transform 0.3s ease;
+}
+
+.hover-zoom-in:hover img {
+    transform: scale(1.15);
+}
+/* Additional Utility Classes */
+
+/* Background Gradient Utilities */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-gradient-secondary {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.bg-gradient-success {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+/* Text Utilities */
+.text-gradient {
+    background: linear-gradient(90deg, #4776E6 0%, #8E54E9 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Spacing Utilities */
+.p-0 { padding: 0; }
+.p-1 { padding: 0.25rem; }
+.p-2 { padding: 0.5rem; }
+.p-3 { padding: 0.75rem; }
+.p-4 { padding: 1rem; }
+.p-5 { padding: 1.25rem; }
+.p-6 { padding: 1.5rem; }
+
+.m-0 { margin: 0; }
+.m-1 { margin: 0.25rem; }
+.m-2 { margin: 0.5rem; }
+.m-3 { margin: 0.75rem; }
+.m-4 { margin: 1rem; }
+.m-5 { margin: 1.25rem; }
+.m-6 { margin: 1.5rem; }
+
+/* Display Utilities */
+.d-none { display: none; }
+.d-block { display: block; }
+.d-inline { display: inline; }
+.d-inline-block { display: inline-block; }
+.d-flex { display: flex; }
+.d-grid { display: grid; }
+
+/* Position Utilities */
+.position-relative { position: relative; }
+.position-absolute { position: absolute; }
+.position-fixed { position: fixed; }
+.position-sticky { position: sticky; }
+
+/* Overflow Utilities */
+.overflow-hidden { overflow: hidden; }
+.overflow-auto { overflow: auto; }
+.overflow-scroll { overflow: scroll; }
+
+/* Cursor Utilities */
+.cursor-pointer { cursor: pointer; }
+.cursor-default { cursor: default; }
+.cursor-not-allowed { cursor: not-allowed; }
+
+/* Media Query Variables (for reference) */
+/* max-3xs: screen and (max-width: 360px) */
+/* max-xs: screen and (max-width: 480px) */
+/* max-sm: screen and (max-width: 640px) */
+/* max-md: screen and (max-width: 768px) */
+/* max-lg: screen and (max-width: 1024px) */
+/* max-xl: screen and (max-width: 1280px) */

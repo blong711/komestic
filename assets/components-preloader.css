@@ -1,0 +1,191 @@
+@keyframes pxl_bouncedelay {
+    0%, 80%, 100% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+    40% {
+        -webkit-transform: scale(1.0);
+        transform: scale(1.0);
+    }
+}
+
+@-webkit-keyframes pxl_bouncedelay {
+    0%, 80%, 100% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+    40% {
+        -webkit-transform: scale(1.0);
+        transform: scale(1.0);
+    }
+}
+
+@keyframes px_bouncedelay {
+    0%, 80%, 100% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+    40% {
+        -webkit-transform: scale(1.0);
+        transform: scale(1.0);
+    }
+}
+.preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999999;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: none;
+    background-color: #FFF;
+}
+
+.preloader.loaded {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.preloader .pxl-loader-spinner {
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: 50%;
+    transform: translate(0, -50%);
+    width: 70px;
+    text-align: center;
+}
+
+.preloader .pxl-loader-spinner > div {
+    width: 18px;
+    height: 18px;
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    display: inline-block;
+    -webkit-animation: px_bouncedelay 1.4s infinite ease-in-out both;
+    animation: px_bouncedelay 1.4s infinite ease-in-out both;
+}
+
+.preloader .pxl-loader-spinner .pxl-loader-bounce1 {
+    -webkit-animation-delay: -0.32s;
+    animation-delay: -0.32s;
+}
+
+.preloader .pxl-loader-spinner .pxl-loader-bounce2 {
+    -webkit-animation-delay: -0.16s;
+    animation-delay: -0.16s;
+}
+.loader,
+.button__loader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    inset: 0;
+    z-index: 99999;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.loader svg path,
+.button__loader svg path {
+    animation: fadeOut 1s ease-in-out infinite;
+}
+
+.loader svg path:nth-of-type(1),
+.button__loader svg path:nth-of-type(1) {
+    animation-delay: 0s;
+}
+
+.loader svg path:nth-of-type(2),
+.button__loader svg path:nth-of-type(2) {
+    animation-delay: 0.09615384615s;
+}
+
+.loader svg path:nth-of-type(3),
+.button__loader svg path:nth-of-type(3) {
+    animation-delay: 0.1923076923s;
+}
+
+.loader svg path:nth-of-type(4),
+.button__loader svg path:nth-of-type(4) {
+    animation-delay: 0.28846153845s;
+}
+
+.loader svg path:nth-of-type(5),
+.button__loader svg path:nth-of-type(5) {
+    animation-delay: 0.3846153846s;
+}
+
+.loader svg path:nth-of-type(6),
+.button__loader svg path:nth-of-type(6) {
+    animation-delay: 0.48076923075s;
+}
+
+.loader svg path:nth-of-type(7),
+.button__loader svg path:nth-of-type(7) {
+    animation-delay: 0.5769230769s;
+}
+
+.loader svg path:nth-of-type(8),
+.button__loader svg path:nth-of-type(8) {
+    animation-delay: 0.67307692305s;
+}
+
+.loader svg path:nth-of-type(9),
+.button__loader svg path:nth-of-type(9) {
+    animation-delay: 0.7692307692s;
+}
+
+.loader svg path:nth-of-type(10),
+.button__loader svg path:nth-of-type(10) {
+    animation-delay: 0.86538461535s;
+}
+
+.loader svg path:nth-of-type(11),
+.button__loader svg path:nth-of-type(11) {
+    animation-delay: 0.9615384614s;
+}
+
+.loader svg path:nth-of-type(12),
+.button__loader svg path:nth-of-type(12) {
+    animation-delay: 1.05769230765s;
+}
+
+.loader svg path:nth-of-type(13),
+.button__loader svg path:nth-of-type(13) {
+    animation-delay: 1.1538461538s;
+}
+.is-loading:not(.pxl-button) {
+    color: #FFF;
+}
+
+.is-loading:not(.pxl-button) .loader {
+    backdrop-filter: blur(5px);
+    background-color: rgba(63, 63, 63, .4);
+    opacity: 1;
+    pointer-events: visible;
+}
+.button--loading {
+    position: relative;
+    cursor: wait;
+}
+
+.button--loading:not(:has(.button__text)) {
+    font-size: 0;
+}
+
+.button--loading > *:not(.loader):not(.button__loader):not(.button__blobs) {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.button--loading .loader,
+.button--loading .button__loader {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: visible;
+}

@@ -1,0 +1,209 @@
+/**
+ * WooCommerce WPC Variation Swatches Styles
+ * Converted from SCSS to CSS
+ */
+
+/* === WOOCOMMERCE VARIATIONS === */
+.product.woovr-active form.variations_form .variations,
+.product.woovr-variations + .variations {
+    display: block !important;
+}
+
+.woocommerce div.product form.cart .variations {
+    margin: 0 0 24px 0;
+}
+
+.woocommerce div.product form.cart .variations .wpcvs-attribute label {
+    font-weight: 400;
+}
+
+/* === VARIATIONS === */
+.variations {
+    position: relative;
+    width: fit-content;
+    padding-right: 61px;
+}
+
+.variations .variation .label {
+    color: #000;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.variations .variation + .variation {
+    margin-top: 15px;
+}
+
+/* WPCVS Attributes */
+.variations .wpcvs-attribute {
+    text-transform: capitalize;
+}
+
+.variations .wpcvs-attribute.wpcvs-attribute-label {
+    padding: 0;
+    border-radius: 0;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.variations .wpcvs-attribute.wpcvs-attribute-label label {
+    color: #000;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.variations .wpcvs-attribute.wpcvs-attribute-selected {
+    font-weight: 600;
+    color: #000;
+}
+
+.variations .wpcvs-attribute + .wpcvs-attribute {
+    margin-top: 24px;
+}
+
+/* WPCVS Terms */
+.variations .wpcvs-terms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+}
+
+/* Color & Image Swatches */
+.variations .wpcvs-terms.wpcvs-type-color .wpcvs-term,
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term {
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    margin: 0;
+    border-radius: 50%;
+    padding: 0;
+    border: none;
+    border: thin solid rgba(0, 0, 0, 0);
+    transition: border-color .3s linear;
+}
+
+.variations .wpcvs-terms.wpcvs-type-color .wpcvs-term .wpcvs-term-inner,
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term .wpcvs-term-inner {
+    width: auto;
+    height: auto;
+    line-height: auto;
+    background-color: transparent;
+    border-radius: inherit;
+    position: absolute;
+    inset: 4px;
+}
+
+.variations .wpcvs-terms.wpcvs-type-color .wpcvs-term .wpcvs-term-inner::before,
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term .wpcvs-term-inner::before {
+    display: none;
+}
+
+.variations .wpcvs-terms.wpcvs-type-color .wpcvs-term.wpcvs-selected,
+.variations .wpcvs-terms.wpcvs-type-color .wpcvs-term:hover,
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term.wpcvs-selected,
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term:hover {
+    border-color: #000000;
+}
+
+.variations .wpcvs-terms.wpcvs-type-color .wpcvs-term .wpcvs-term-color,
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term .wpcvs-term-color {
+    border-radius: 0;
+    width: auto;
+    flex: 0 0 auto;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+}
+
+/* Image Swatches */
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term .wpcvs-term-image {
+    border-radius: 0;
+    width: auto;
+    flex: 0 0 auto;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+}
+
+.variations .wpcvs-terms.wpcvs-type-image .wpcvs-term .wpcvs-term-image img {
+    border-radius: inherit;
+}
+
+/* Button Swatches */
+.variations .wpcvs-terms.wpcvs-type-button .wpcvs-term {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    padding-inline: 10px;
+    line-height: auto;
+    border-radius: 6px;
+    border: thin solid #EBEBEB;
+    height: 48px;
+    text-align: center;
+    min-width: 84px;
+    color: #000;
+    font-family: var(--font-primary);
+    font-size: 20px;
+    font-weight: 500;
+    transition: all .3s linear;
+}
+
+.variations .wpcvs-terms.wpcvs-type-button .wpcvs-term .wpcvs-term-inner {
+    display: inline-block;
+    height: auto;
+    line-height: normal;
+    background-color: transparent;
+}
+
+.variations .wpcvs-terms.wpcvs-type-button .wpcvs-term .wpcvs-term-inner::before {
+    display: none;
+}
+
+.variations .wpcvs-terms.wpcvs-type-button .wpcvs-term .wpcvs-term-inner .wpcvs-term-label {
+    padding: 0;
+}
+
+.variations .wpcvs-terms.wpcvs-type-button .wpcvs-term.wpcvs-selected,
+.variations .wpcvs-terms.wpcvs-type-button .wpcvs-term:hover {
+    background-color: #252525;
+    color: #FFF;
+    border-color: #252525;
+}
+
+/* Reset Variations Button */
+.variations .reset_variations {
+    display: none !important;
+    --pxl-box-size: 46px;
+    width: var(--pxl-box-size);
+    min-width: var(--pxl-box-size);
+    height: var(--pxl-box-size);
+    border-radius: 50%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+    background-color: #FD5900;
+    border: thin solid #FD5900;
+    color: #FFF;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all .3s linear;
+    margin: 0;
+}
+
+.variations .reset_variations:hover {
+    background-color: transparent;
+    color: #FD5900;
+}

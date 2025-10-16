@@ -1,0 +1,526 @@
+.hover-tilt {
+    transform-style: preserve-3d;
+    transform: perspective(500px);
+    transition: all var(--pxl-transition-duration) linear, transform 0s !important;
+}
+
+.hover-tilt * {
+    transform: translateZ(80px);
+}
+.hover-3d-cube-flip {
+    --pxl-translate-z: 17px;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateX(-90deg);
+    transition: var(--pxl-transition-duration) linear;
+}
+
+.hover-3d-cube-flip > a {
+    display: block;
+    position: relative;
+    z-index: 99;
+    pointer-events: auto;
+}
+
+.hover-3d-cube-flip * {
+    opacity: 0;
+}
+
+.hover-3d-cube-flip::before,
+.hover-3d-cube-flip::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    text-align: inherit;
+    pointer-events: none;
+}
+
+.hover-3d-cube-flip::before {
+    color: #FFF;
+    transform: rotateX(90deg) translateZ(var(--pxl-translate-z));
+}
+
+.hover-3d-cube-flip::after {
+    color: #D7FF37;
+    transform: translateZ(var(--pxl-translate-z));
+}
+
+.hover-3d-cube-flip:hover,
+.hover-parent:hover .hover-3d-cube-flip,
+.hover-3d-cube-flip .hover-parent.active {
+    transform: rotateX(0deg);
+}
+.hover-fade-in-up:hover {
+    animation: fadeInUp .25s linear forwards;
+    -webkit-animation: fadeInUp .25s linear forwards;
+}
+.image--default {
+    --pxl-scale: 1.15;
+    --pxl-transition-duration: .5s;
+    overflow: hidden;
+}
+
+.image--default img {
+    transition: var(--pxl-transition-duration) ease;
+}
+
+.image--default:hover img,
+.pxl-post-item:hover .image--default img,
+.image--default .pxl-product-item:hover img {
+    transform: scale(var(--pxl-scale)) rotate(5deg);
+}
+.image--parallax {
+    overflow: hidden;
+    pointer-events: visible;
+    cursor: pointer;
+}
+
+.image--parallax img {
+    transition: 0s !important;
+}
+.image--distortion-transition {
+    position: relative;
+}
+
+.image--distortion-transition > a,
+.image--distortion-transition > img {
+    display: block;
+    position: relative;
+    z-index: 9;
+    height: 100%;
+    opacity: 0;
+}
+
+.image--distortion-transition canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.image--overlay-blur {
+    position: relative;
+    display: inline-flex;
+    overflow: hidden;
+}
+
+.image--overlay-blur::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 9;
+    pointer-events: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6.5px);
+    opacity: 0;
+    transition: opacity .3s linear;
+}
+
+.image--overlay-blur:hover::before {
+    opacity: 1;
+}
+.image--overlay-fade--x {
+    position: relative;
+}
+
+.image--overlay-fade--x::before {
+    position: absolute;
+    content: '';
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transform: scaleX(0);
+    pointer-events: none;
+    background-color: rgba(255, 255, 255, 0.15);
+    transition: .3s;
+}
+
+.image--overlay-fade--x:hover::before,
+.pxl-post-item:hover .image--overlay-fade--x::before,
+.image--overlay-fade--x .pxl-product-item:hover::before {
+    animation: custom-anim1 .75s linear forwards;
+    -webkit-animation: custom-anim1 .75s linear forwards;
+}
+.image--overlay-fade--y {
+    position: relative;
+}
+
+.image--overlay-fade--y::before {
+    position: absolute;
+    content: '';
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transform: scaleY(0);
+    pointer-events: none;
+    background-color: rgba(255, 255, 255, 0.15);
+    transition: .3s;
+}
+
+.image--overlay-fade--y:hover::before,
+.pxl-post-item:hover .image--overlay-fade--y::before,
+.image--overlay-fade--y .pxl-product-item:hover::before {
+    animation: custom-anim2 .75s linear forwards;
+    -webkit-animation: custom-anim2 .75s linear forwards;
+}
+.image--flashing:hover img,
+.pxl-post-item:hover .image--flashing img,
+.image--flashing .pxl-product-item:hover img {
+    -webkit-animation: custom-flash 1s ease-in-out;
+    animation: custom-flash 1s ease-in-out;
+}
+.image--overlay-shine {
+    position: relative;
+}
+
+.image--overlay-shine::before {
+    position: absolute;
+    top: 0;
+    left: -75%;
+    display: block;
+    content: '';
+    width: 50%;
+    height: 100%;
+    background: -webkit-linear-gradient(left, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+    background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+    -webkit-transform: skewX(-25deg);
+    transform: skewX(-25deg);
+    transition: left .75s ease;
+    pointer-events: none;
+}
+
+.image--overlay-shine:hover::before,
+.pxl-post-item:hover .image--overlay-shine::before,
+.image--overlay-shine .pxl-product-item:hover::before {
+    left: 125%;
+}
+.hover-text-default {
+    transition: .25s linear;
+}
+
+.hover-text-default > a {
+    color: inherit;
+    transition: none;
+}
+
+.hover-text-default:hover,
+.hover-text-default .hover-parent:hover {
+    color: var(--color-primary);
+}
+.hover-text-underline {
+    --pxl-height: 2px;
+    transition: .25s linear;
+}
+
+.hover-text-underline:hover,
+.hover-text-underline .hover-parent:hover {
+    text-decoration: underline var(--pxl-height) currentColor;
+}
+.hover-text-fill {
+    --link-color: currentcolor;
+    --link-color-hover: var(--color-primary);
+    position: relative;
+    display: inline-block;
+    color: var(--link-color);
+    overflow: hidden;
+    background: linear-gradient(to right, var(--link-color-hover), var(--link-color-hover) 50%, var(--link-color) 50%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s ease;
+}
+
+.hover-text-fill:hover,
+.hover-text-fill .hover-parent:hover {
+    background-position: 0 100%;
+}
+.hover-box-default:hover {
+    background-color: #000;
+}
+.hover-spotlight-scale {
+    position: relative;
+    overflow: hidden;
+}
+
+.hover-spotlight-scale .item-spotlight {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    scale: 0;
+    left: 0;
+    top: 0;
+    border-radius: 50%;
+    pointer-events: none;
+    background-color: var(--color-tertiary);
+    z-index: 0;
+}
+.hover-link-underline-slide > .menu-text::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    left: auto;
+    right: 0;
+    bottom: 0;
+    transition: all .3s ease;
+    background-color: currentColor;
+}
+
+.hover-link-underline-slide:hover > .menu-text::after,
+.hover-link-underline-slide.active > .menu-text::after,
+.menu-item:hover .hover-link-underline-slide > .menu-text::after,
+.menu-item.active .hover-link-underline-slide > .menu-text::after,
+.current-menu-parent .hover-link-underline-slide > .menu-text::after,
+.current_page_item .hover-link-underline-slide > .menu-text::after,
+.pxl-onepage-active .hover-link-underline-slide > .menu-text::after,
+.hover-link-underline-slide .current-menu-item > .menu-text::after {
+    width: 100%;
+    left: 0;
+    right: auto;
+}
+.hover-popup-dot {
+    position: relative;
+}
+
+.hover-popup-dot::before {
+    --pxl-box-size: 8px;
+    width: var(--pxl-box-size);
+    min-width: var(--pxl-box-size);
+    height: var(--pxl-box-size);
+    border-radius: 50%;
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: currentColor;
+    scale: 0;
+    transition: inherit;
+}
+
+.hover-popup-dot:hover,
+.hover-popup-dot.active,
+.menu-item:hover .hover-popup-dot,
+.menu-item.active .hover-popup-dot,
+.current-menu-parent .hover-popup-dot,
+.current_page_item .hover-popup-dot,
+.pxl-onepage-active .hover-popup-dot,
+.hover-popup-dot .current-menu-item {
+    color: var(--link-color-hover);
+    padding-left: 14px;
+}
+
+.hover-popup-dot:hover::before,
+.hover-popup-dot.active::before,
+.menu-item:hover .hover-popup-dot::before,
+.menu-item.active .hover-popup-dot::before,
+.current-menu-parent .hover-popup-dot::before,
+.current_page_item .hover-popup-dot::before,
+.pxl-onepage-active .hover-popup-dot::before,
+.hover-popup-dot .current-menu-item::before {
+    scale: 1;
+}
+.hover-box-shadow-underfoot .box-item {
+    position: relative;
+    --pxl-width: 100%;
+    --pxl-height: 30px;
+    --pxl-background-color: rgba(0, 0, 0, .25);
+    transition: opacity .25s linear, transform .25s linear;
+}
+
+.hover-box-shadow-underfoot .box-item::after {
+    content: '';
+    width: var(--pxl-width);
+    height: var(--pxl-height);
+    border-radius: 50%;
+    background-color: var(--pxl-background-color);
+    filter: blur(5px);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: opacity .25s linear, transform .25s linear;
+    opacity: 0;
+}
+
+.hover-box-shadow-underfoot:hover .box-item {
+    transform: translateY(calc(-1 * var(--pxl-height)));
+}
+
+.hover-box-shadow-underfoot:hover .box-item::after {
+    opacity: 1;
+    transform: translateY(calc(5px + var(--pxl-height)));
+}
+.hover-text-slide-ttb {
+    position: relative;
+    display: block;
+    transition: all .25s ease;
+}
+
+.hover-text-slide-ttb::after {
+    display: inherit;
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    height: 0;
+    color: red;
+}
+
+.hover-text-slide-ttb:hover::after {
+    height: 100%;
+}
+.hover-scale-fill {
+    position: relative;
+    transition: scale .25s linear;
+}
+
+.hover-scale-fill svg,
+.hover-scale-fill i {
+    position: relative;
+    z-index: 9;
+}
+
+.hover-scale-fill::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    scale: 0;
+    background-color: #fff;
+    transition: inherit;
+    border-radius: inherit;
+}
+
+.hover-scale-fill:hover::before {
+    scale: 1;
+}
+.hover-scale-outline {
+    position: relative;
+    transition: all .25s linear;
+}
+
+.hover-scale-outline svg,
+.hover-scale-outline i {
+    position: relative;
+    z-index: 9;
+}
+
+.hover-scale-outline::before {
+    content: '';
+    position: absolute;
+    inset: 1px;
+    scale: 0;
+    background-color: #fff;
+    transition: inherit;
+    border-radius: inherit;
+}
+
+.hover-scale-outline:hover {
+    color: var(--link-color-hover);
+}
+
+.hover-scale-outline:hover::before {
+    scale: 1;
+}
+.image--transition {
+    position: relative;
+}
+
+.image--transition .canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.image--transition .pxl-image-group {
+    display: block;
+}
+
+.image--transition .pxl-image-group img {
+    object-fit: cover;
+}
+
+.image--transition .pxl-image-group img .image-back,
+.image--transition .pxl-image-group img .map {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+.hover-slide-fill {
+    position: relative;
+    overflow: hidden;
+}
+
+.hover-slide-fill .in-top::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0;
+    transition: .25s;
+    background-color: var(--color-tertiary);
+    border-radius: inherit;
+}
+
+.hover-slide-fill .in-top:hover {
+    color: #FFF;
+}
+
+.hover-slide-fill .in-top:hover::before {
+    height: 100%;
+}
+.hover-animation-flipX:hover > svg,
+.hover-animation-flipX:hover > i,
+.hover-animation-flipX .pxl-icon-box-wrapper:hover > svg,
+.hover-animation-flipX .pxl-icon-box-wrapper:hover > i {
+    animation: flipX .5s linear forwards;
+    -webkit-animation: flipX .5s linear forwards;
+}
+.hover-animation-flipY:hover > svg,
+.hover-animation-flipY:hover > i,
+.hover-animation-flipY .pxl-icon-box-wrapper:hover > svg,
+.hover-animation-flipY .pxl-icon-box-wrapper:hover > i {
+    animation: flipY .5s linear forwards;
+    -webkit-animation: flipY .5s linear forwards;
+}
+.hover-animation-shrink-expand:hover > svg,
+.hover-animation-shrink-expand:hover > i,
+.hover-animation-shrink-expand .pxl-icon-box-wrapper:hover > svg,
+.hover-animation-shrink-expand .pxl-icon-box-wrapper:hover > i {
+    animation: shrink-expand .5s linear forwards;
+    -webkit-animation: shrink-expand .5s linear forwards;
+}
+.hover-animation-grow-normalize:hover > svg,
+.hover-animation-grow-normalize:hover > i,
+.hover-animation-grow-normalize .pxl-icon-box-wrapper:hover > svg,
+.hover-animation-grow-normalize .pxl-icon-box-wrapper:hover > i {
+    animation: grow-normalize .5s linear infinite;
+    -webkit-animation: grow-normalize .5s linear infinite;
+}
+.hover-animation-rotate-zoom-in:hover > svg,
+.hover-animation-rotate-zoom-in:hover > i,
+.hover-animation-rotate-zoom-in .pxl-icon-box-wrapper:hover > svg,
+.hover-animation-rotate-zoom-in .pxl-icon-box-wrapper:hover > i {
+    animation: rotate-zoom-in .5s ease forwards;
+    -webkit-animation: rotate-zoom-in .5s ease forwards;
+}

@@ -1,0 +1,4 @@
+This file was originally SCSS code incorrectly saved as .css
+Original file had 398 syntax errors due to SCSS syntax
+See git history or backups for original content
+A proper CSS version has been generated

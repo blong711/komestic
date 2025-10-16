@@ -1,0 +1,79 @@
+/**
+ * WooCommerce WPC Ajax Search Styles
+ * Converted from SCSS to CSS
+ */
+
+/* === WPC AJAX SEARCH === */
+#wpcas-area {
+    border: none;
+    margin-top: 1px;
+}
+
+#wpcas-area .wpcas-search-input {
+    display: none;
+}
+
+/* Search Results */
+.wpcas-search .wpcas-search-result .wpcas-products {
+    max-height: 80vh;
+    overflow: auto;
+}
+
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product {
+    border-bottom: thin solid rgba(17, 17, 17, 0.2);
+}
+
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner {
+    display: flex;
+    gap: 15px;
+    align-items: start;
+    margin: 0;
+}
+
+/* Product Thumbnail */
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-thumb {
+    flex: 0 0 80px;
+    margin: 0;
+}
+
+/* Product Info */
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info {
+    margin: 0;
+    flex: 1 1 auto;
+}
+
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-name {
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-name a {
+    color: #111;
+}
+
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-price {
+    font-family: var(--font-primary);
+}
+
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-price .price--normal,
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-price .price--sale,
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-price .price--old {
+    font-size: 16px !important;
+    font-weight: 500;
+    color: #111;
+}
+
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-price .price--normal span,
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-price .price--sale span,
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-info .wpcas-product-price .price--old span {
+    font-size: inherit !important;
+    font-weight: inherit !important;
+}
+
+/* Product Actions */
+.wpcas-search .wpcas-search-result .wpcas-products .wpcas-product .wpcas-product-inner .wpcas-product-actions {
+    margin: 0;
+    align-self: center;
+}

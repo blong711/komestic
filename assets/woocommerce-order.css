@@ -1,0 +1,469 @@
+/**
+ * WooCommerce Order Styles
+ * Converted from SCSS to CSS
+ */
+
+/* === ORDER SUMMARY === */
+.order-summary ul {
+    list-style: none;
+    margin: 0;
+}
+
+/* Order Table */
+.order-summary .order-table ul li {
+    text-align: center;
+}
+
+.order-summary .order-table ul .order-id,
+.order-summary .order-table ul .order-date {
+    flex-basis: 20.4%;
+}
+
+.order-summary .order-table ul .order-total {
+    flex-basis: 20.5%;
+}
+
+.order-summary .order-table ul .order-payment-method {
+    flex-basis: 38.8%;
+}
+
+@media (max-width: 767px) {
+    .order-summary .order-table ul li {
+        text-align: start;
+    }
+    
+    .order-summary .order-table ul .order-id,
+    .order-summary .order-table ul .order-date,
+    .order-summary .order-table ul .order-total,
+    .order-summary .order-table ul .order-payment-method {
+        flex-basis: 100%;
+    }
+}
+
+/* Order Table Header */
+.order-summary .order-table .header {
+    display: flex;
+    gap: 1px;
+}
+
+.order-summary .order-table .header li {
+    background-color: #EBEBEB;
+    color: #1F1F1F;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55556;
+    text-transform: uppercase;
+    padding: 16px 5px;
+}
+
+@media (max-width: 767px) {
+    .order-summary .order-table .header {
+        display: none;
+    }
+}
+
+/* Order Table Body */
+.order-summary .order-table .body li {
+    position: relative;
+    display: flex;
+    gap: 1px;
+    color: #1F1F1F;
+    letter-spacing: -0.32px;
+}
+
+@media (max-width: 767px) {
+    .order-summary .order-table .body li {
+        flex-wrap: wrap;
+    }
+}
+
+.order-summary .order-table .body li > div {
+    padding: 16px 5px;
+}
+
+.order-summary .order-table .body li > div.order-total .price {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+}
+
+.order-summary .order-table .body li > div.order-total .price del {
+    font-size: 14px;
+}
+
+.order-summary .order-table .body li > div.order-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-summary .order-table .body li > div.order-action a {
+    background-color: transparent;
+    color: #000000;
+}
+
+@media (max-width: 767px) {
+    .order-summary .order-table .body li > div {
+        flex-basis: 100% !important;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        justify-content: space-between;
+        padding: 10px 15px;
+    }
+    
+    .order-summary .order-table .body li > div::before {
+        content: attr(data-title);
+        display: inline-block;
+        font-weight: 600;
+    }
+    
+    .order-summary .order-table .body li > div.order-action {
+        justify-content: space-between;
+    }
+    
+    .order-summary .order-table .body li > div.order-id {
+        background-color: #EBEBEB;
+    }
+    
+    .order-summary .order-table .body li > div.order-id::before {
+        min-width: none;
+    }
+    
+    .order-summary .order-table .body li > div + div {
+        border-bottom: thin solid #EBEBEB;
+    }
+}
+
+.order-summary .order-table .body li + li {
+    border-top: thin solid #EBEBEB;
+}
+
+@media (max-width: 767px) {
+    .order-summary .order-table .body li + li {
+        border: none;
+        margin-top: 15px;
+    }
+}
+
+.order-summary .order-table .body li .pxl-link {
+    position: absolute;
+    inset: 0;
+    z-index: 9;
+}
+
+/* === ORDER TRACKING === */
+.order-summary .order-tracking {
+    margin-top: 100px;
+}
+
+@media (max-width: 991px) {
+    .order-summary .order-tracking {
+        margin-top: 85px;
+    }
+}
+
+@media (max-width: 767px) {
+    .order-summary .order-tracking {
+        margin-top: 60px;
+    }
+}
+
+.order-summary .order-tracking .line {
+    position: absolute;
+    width: 90%;
+    height: 1px;
+    z-index: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 43px;
+    background-color: #EFEFEF;
+}
+
+@media (max-width: 991px) {
+    .order-summary .order-tracking .line {
+        left: 43px;
+        top: 0;
+        transform: translateX(0);
+        width: 1px;
+        height: 100%;
+    }
+}
+
+.order-summary .order-tracking .progress {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 660px;
+    margin: 0 auto;
+}
+
+@media (max-width: 991px) {
+    .order-summary .order-tracking .progress {
+        flex-direction: column;
+        justify-content: start;
+    }
+}
+
+.order-summary .order-tracking .step {
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.order-summary .order-tracking .step.active .order-tracking__icon {
+    background-color: #FD5900;
+    color: #FFF;
+}
+
+.order-summary .order-tracking .step.active .order-tracking__label {
+    color: #FD5900;
+}
+
+@media (max-width: 991px) {
+    .order-summary .order-tracking .step {
+        text-align: start;
+        flex-direction: row;
+    }
+}
+
+.order-summary .order-tracking .icon {
+    display: inline-block;
+    --pxl-box-size: 83px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--pxl-box-size);
+    min-width: var(--pxl-box-size);
+    height: var(--pxl-box-size);
+    border-radius: 50%;
+    background-color: #EFEFEF;
+    color: #FD5900;
+}
+
+.order-summary .order-tracking .label {
+    display: block;
+    margin-bottom: 4px;
+    color: #000;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55556;
+    text-transform: uppercase;
+}
+
+.order-summary .order-tracking .date {
+    display: block;
+    color: #1F1F1F;
+    font-size: 14px;
+    line-height: 1.42857;
+}
+
+/* === ORDER CUSTOMER === */
+.order-summary .order-customer {
+    margin-top: 64px;
+    border-radius: 20px;
+    border: thin solid #EBEBEB;
+    background-color: #FFF;
+    padding: 32px 44px 32px 32px;
+}
+
+@media (max-width: 767px) {
+    .order-summary .order-customer {
+        padding: 30px 15px;
+    }
+}
+
+.order-summary .order-customer .inner {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.order-summary .order-customer.order-customer--shipping,
+.order-summary .order-customer.order-customer--billing {
+    flex: 0 1 299px;
+}
+
+.order-summary .order-customer .title {
+    color: #1F1F1F;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55556;
+    text-transform: uppercase;
+    margin-bottom: 21px;
+}
+
+.order-summary .order-customer .info {
+    line-height: 1.8;
+}
+
+/* === ORDER DETAIL === */
+.order-detail .title {
+    color: #000000;
+    text-transform: uppercase;
+    margin-bottom: 36px;
+}
+
+.order-detail .product {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 767px) {
+    .order-detail .product {
+        flex-direction: column;
+    }
+}
+
+.order-detail .product .featured {
+    flex: 0 0 96px;
+    position: relative;
+}
+
+@media (max-width: 767px) {
+    .order-detail .product .featured {
+        flex: 0 0 100%;
+    }
+}
+
+.order-detail .product .featured img {
+    border-radius: 8px;
+    max-width: 120px;
+}
+
+.order-detail .product .quantity {
+    position: absolute;
+    top: -12px;
+    right: -11px;
+    text-align: center;
+    line-height: 24px;
+    width: 24px;
+    background-color: #FD5900;
+    color: #FFF;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 50%;
+}
+
+.order-detail .product .content {
+    flex: 1 1 auto;
+}
+
+@media (max-width: 767px) {
+    .order-detail .product .content {
+        flex: 0 0 100%;
+    }
+}
+
+.order-detail .product .name {
+    color: #1F1F1F;
+    letter-spacing: -0.32px;
+}
+
+.order-detail .product .attributes {
+    margin-top: 8px;
+    color: #1F1F1F;
+    font-size: 14px;
+    line-height: 1.42857;
+}
+
+.order-detail .product .price {
+    flex: 0 0 auto;
+    color: #000;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55556;
+    align-self: center;
+}
+
+.order-detail .product + .product {
+    margin-top: 20px;
+}
+
+/* Divider */
+.order-detail .divider {
+    display: block;
+    height: 1px;
+    background-color: rgba(161, 161, 161, 0.2);
+    margin-block: 31.5px;
+    border: none;
+}
+
+/* Order Calculations */
+.order-detail .calc-item {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    color: #000;
+    letter-spacing: -0.32px;
+    text-transform: uppercase;
+}
+
+.order-detail .calc-item + .order-detail__calc-item {
+    margin-top: 15px;
+}
+
+.order-detail .calc-item.order-detail__total {
+    color: #000;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.33333;
+    text-transform: uppercase;
+}
+
+.order-detail .calc-item.order-detail__total .price {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.order-detail .calc-item.order-detail__total .price del {
+    font-size: 20px;
+}
+
+/* === EMPTY ORDER === */
+.orders-content:has(.order-empty) .elementor-widget-pxl_heading {
+    display: none;
+}
+
+.order-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.order-empty .image {
+    margin-bottom: 42px;
+}
+
+.order-empty .title {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.3125;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.order-empty .note {
+    margin-bottom: 32px;
+}
+
+.order-empty .pxl-button {
+    padding-inline: 40px;
+    border: thin solid #FD5900;
+    color: #FD5900;
+    background-color: #FFF;
+}
+
+.order-empty .pxl-button:hover {
+    color: #FFF;
+}

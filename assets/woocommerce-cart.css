@@ -1,0 +1,836 @@
+/**
+ * WooCommerce Cart Styles
+ * Converted from SCSS to CSS
+ */
+
+/* === FREE SHIPPING === */
+.free-shipping .free-shipping__title {
+    color: #000;
+    text-align: center;
+    font-family: var(--font-primary);
+    font-size: 18px;
+    line-height: 1.55556;
+    letter-spacing: -0.18px;
+    margin-bottom: 35px;
+}
+
+.free-shipping .free-shipping__title .highlight {
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.free-shipping .progress-bar {
+    max-width: 505px;
+    margin: 0 auto;
+}
+
+/* === WOOCOMMERCE CART === */
+.woocommerce-cart #pxl-main {
+    padding: 0;
+}
+
+.woocommerce-cart .product-cart .cart-header {
+    margin-bottom: 114px;
+}
+
+@media (max-width: 1199px) {
+    .woocommerce-cart .product-cart .cart-header {
+        margin-bottom: 105px;
+    }
+}
+
+@media (max-width: 991px) {
+    .woocommerce-cart .product-cart .cart-header {
+        margin-bottom: 90px;
+    }
+}
+
+.woocommerce-cart .product-cart .cart-body {
+    display: flex;
+    gap: 60px 24px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+@media (max-width: 1199px) {
+    .woocommerce-cart .product-cart .cart-body {
+        flex-wrap: wrap;
+    }
+}
+
+/* Cart Form */
+form.woocommerce-cart-form {
+    flex: 0 1 1030px;
+}
+
+@media (max-width: 1199px) {
+    form.woocommerce-cart-form {
+        flex: 0 1 100%;
+        max-width: 100%;
+    }
+}
+
+form.woocommerce-cart-form .shop_table,
+form.woocommerce-cart-form .cart-table {
+    border: none;
+    margin: 0;
+}
+
+form.woocommerce-cart-form .shop_table .product-info,
+form.woocommerce-cart-form .cart-table .product-info {
+    flex-basis: 443px;
+    flex-grow: 1;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .product-info,
+    form.woocommerce-cart-form .cart-table .product-info {
+        flex-basis: 100%;
+    }
+}
+
+form.woocommerce-cart-form .shop_table .product-price,
+form.woocommerce-cart-form .cart-table .product-price {
+    flex-basis: 183px;
+    min-width: fit-content;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .product-price,
+    form.woocommerce-cart-form .cart-table .product-price {
+        flex-basis: 100%;
+    }
+}
+
+form.woocommerce-cart-form .shop_table .product-quantity,
+form.woocommerce-cart-form .cart-table .product-quantity {
+    flex-basis: 184px;
+    min-width: fit-content;
+    flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .product-quantity,
+    form.woocommerce-cart-form .cart-table .product-quantity {
+        flex-basis: 100%;
+    }
+}
+
+form.woocommerce-cart-form .shop_table .product-subtotal,
+form.woocommerce-cart-form .cart-table .product-subtotal {
+    flex-basis: 220px;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .product-subtotal,
+    form.woocommerce-cart-form .cart-table .product-subtotal {
+        flex-basis: 100%;
+    }
+}
+
+/* Cart Table Header */
+form.woocommerce-cart-form .shop_table .cart-table-header,
+form.woocommerce-cart-form .cart-table .cart-table-header {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-header .table-title,
+form.woocommerce-cart-form .cart-table .cart-table-header .table-title {
+    color: #1F1F1F;
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55556;
+    text-transform: uppercase;
+    padding: 16px 24px;
+    background-color: #EBEBEB;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .cart-table-header,
+    form.woocommerce-cart-form .cart-table .cart-table-header {
+        display: none;
+    }
+}
+
+/* Cart Table Items */
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item {
+    position: relative;
+    display: flex;
+    gap: 15px 1px;
+    min-height: 168px;
+    padding: 24px 0;
+    border-bottom: thin solid rgba(60, 60, 60, 0.14);
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item {
+        flex-direction: column;
+        align-items: start;
+        padding: 30px 0;
+    }
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item.cart-table-item--add-gift-wrap,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item.cart-table-item--add-gift-wrap {
+    min-height: auto;
+    padding-block: 34px 32px;
+    border: none;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item > div,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item > div {
+    width: 100%;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item > div:not(.product-info),
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item > div:not(.product-info) {
+    display: flex;
+    gap: 24px;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item > div:not(.product-info)::before,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item > div:not(.product-info)::before {
+    content: attr(data-title);
+    display: none;
+    font-size: 16px;
+    font-weight: 500;
+    min-width: 85px;
+    color: #000;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item > div:not(.product-info),
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item > div:not(.product-info) {
+        align-items: center;
+    }
+    
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item > div:not(.product-info)::before,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item > div:not(.product-info)::before {
+        display: inline-block;
+    }
+}
+
+/* Product Info */
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info {
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info .product-image,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info .product-image {
+    flex: 0 0 120px;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info .product-image img,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info .product-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    max-width: 120px;
+}
+
+@media (min-width: 768px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info .product-image img,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info .product-image img {
+        max-height: 150px;
+    }
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info .product-image,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info .product-image {
+        flex-shrink: 1;
+    }
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info .product-name,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info .product-name {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #1F1F1F;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: -0.16px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info .product-name,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info .product-name {
+        flex-shrink: 2;
+    }
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info .product-attributes,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info .product-attributes {
+    color: #818181;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    line-height: 1.42857;
+    text-transform: capitalize;
+}
+
+@media (max-width: 1199px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info {
+        flex-direction: row;
+    }
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-info,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-info {
+        flex-direction: column;
+    }
+}
+
+/* Product Price & Subtotal */
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-price,
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-subtotal,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-price,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-subtotal {
+    color: #000;
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.55556;
+    padding-inline: 24px 15px;
+    align-items: start;
+}
+
+@media (max-width: 767px) {
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-price,
+    form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-subtotal,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-price,
+    form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-subtotal {
+        padding-inline: 0;
+    }
+}
+
+/* Product Quantity */
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-quantity,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-quantity {
+    height: fit-content;
+    gap: 24px;
+    align-items: center;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-quantity .quantity > input,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-quantity .quantity > input {
+    width: 92px;
+    height: 30px;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-quantity .remove,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-quantity .remove {
+    width: auto;
+    height: auto;
+    display: inline-block;
+    color: #1F1F1F !important;
+    font-weight: 400;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    line-height: 1.05;
+    position: relative;
+    background-image: linear-gradient(transparent calc(100% - 1px), currentcolor 0px);
+    background-size: 0%;
+    background-position: 0% 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.3s ease;
+}
+
+form.woocommerce-cart-form .shop_table .cart-table-content .cart-table-item .product-quantity .remove:hover,
+form.woocommerce-cart-form .cart-table .cart-table-content .cart-table-item .product-quantity .remove:hover {
+    background-size: 100%;
+}
+
+/* Cart Note */
+form.woocommerce-cart-form .shop_table label,
+form.woocommerce-cart-form .cart-table label {
+    color: #1F1F1F;
+    letter-spacing: -0.32px;
+}
+
+form.woocommerce-cart-form .shop_table .cart-note label,
+form.woocommerce-cart-form .cart-table .cart-note label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+form.woocommerce-cart-form .shop_table .cart-note textarea,
+form.woocommerce-cart-form .cart-table .cart-note textarea {
+    border-radius: 10px;
+    border: thin solid #EBEBEB;
+    height: 206px;
+    color: #1F1F1F;
+}
+
+/* Update Cart Button */
+form.woocommerce-cart-form .shop_table .pxl-button[name="update_cart"],
+form.woocommerce-cart-form .cart-table .pxl-button[name="update_cart"] {
+    border-radius: 82px;
+    background-color: #FFC942;
+    line-height: 52px;
+    height: 52px;
+    padding: 0 42px;
+    color: #3C3C3C;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 800;
+    border: thin solid #FFC942 !important;
+    display: none;
+}
+
+form.woocommerce-cart-form .shop_table .pxl-button[name="update_cart"] .screen-reader-text,
+form.woocommerce-cart-form .cart-table .pxl-button[name="update_cart"] .screen-reader-text {
+    display: block;
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+}
+
+form.woocommerce-cart-form .shop_table .pxl-button[name="update_cart"] .button__text,
+form.woocommerce-cart-form .cart-table .pxl-button[name="update_cart"] .button__text {
+    pointer-events: none;
+}
+
+/* === CART COLLATERALS === */
+.woocommerce-cart .cart-collaterals {
+    flex: 1 1 464px;
+    max-width: 464px;
+    position: relative;
+}
+
+@media (max-width: 1199px) {
+    .woocommerce-cart .cart-collaterals {
+        flex-grow: 0;
+    }
+}
+
+/* Cart Totals */
+.woocommerce-cart .cart-collaterals .cart_totals {
+    width: 100%;
+    float: none;
+    padding: 32px;
+    margin: 0;
+    border-radius: 20px;
+    border: thin solid #EBEBEB;
+    background-color: #FFF;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 767px) {
+    .woocommerce-cart .cart-collaterals .cart_totals {
+        padding: 30px 15px;
+    }
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .cart_totals-box {
+    margin-bottom: 20px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .cart_totals-box .cart_totals-title {
+    color: var(--color-tertiary);
+    font-family: var(--font-primary);
+    font-weight: 500;
+    line-height: 1.33333;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .cart_totals-box .cart_totals-title .total-amount strong {
+    font-weight: 500;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .cart_totals-box .cart_total-note {
+    color: #000;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: -0.32px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table {
+    border: none;
+    border-radius: 0;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0;
+    border: none;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr + tr {
+    margin-top: 30px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr th,
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr td {
+    display: block;
+    padding: 0;
+    border: none;
+    margin: 0;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr th::before,
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr td::before {
+    display: none;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.cart-subtotal th,
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.cart-subtotal td {
+    color: #5C6672;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.75;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.order-total th *,
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.order-total td * {
+    color: var(--color-tertiary);
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.75;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td .woocommerce-shipping-destination {
+    display: block;
+    color: #FFF;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td .woocommerce-shipping-destination strong {
+    font-weight: 500;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td #shipping_method.woocommerce-shipping-methods li {
+    margin-bottom: 5px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td #shipping_method.woocommerce-shipping-methods label,
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td #shipping_method.woocommerce-shipping-methods input {
+    display: block;
+    color: #FFF;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td #shipping_method.woocommerce-shipping-methods label .amount,
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td #shipping_method.woocommerce-shipping-methods input .amount {
+    font-weight: inherit;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td #shipping_method li {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 300;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td #shipping_method li input {
+    width: 10px;
+    height: 10px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td form.woocommerce-shipping-calculator {
+    width: 100%;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td form.woocommerce-shipping-calculator .shipping-calculator-button {
+    margin: 0;
+    display: block;
+    color: #FFF;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td form.woocommerce-shipping-calculator .shipping-calculator-button:hover {
+    color: var(--color-secondary);
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td form.woocommerce-shipping-calculator .selection .select2-selection {
+    height: auto;
+    text-align: start;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td form.woocommerce-shipping-calculator .selection .select2-selection__rendered {
+    padding: 0 20px;
+    line-height: 42px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td form.woocommerce-shipping-calculator .button {
+    line-height: 43px;
+    border-radius: 100px;
+    background-color: #FFF;
+    color: var(--color-tertiary);
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 0 32px;
+    border: thin solid #FFF;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.shipping td form.woocommerce-shipping-calculator .button:hover {
+    background-color: transparent;
+    color: #FFF;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals > table.shop_table tbody tr.order-total td .woocommerce-Price-amount {
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.55;
+    color: inherit;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .divider {
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #EBEBEB;
+    margin-block: 24px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .cart_total-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1F1F1F;
+    font-weight: 400;
+    letter-spacing: -0.32px;
+    margin-bottom: 32px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .cart_total-checkbox a {
+    font-weight: 500;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .cart_total-checkbox input {
+    margin: 0;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .wc-proceed-to-checkout {
+    padding: 0;
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .wc-proceed-to-checkout .pxl-button {
+    --pxl-background-color: #101828;
+    width: 100%;
+    margin-bottom: 0;
+    font-size: 16px;
+    color: #FFF;
+    font-family: var(--font-primary);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .payment-method {
+    text-align: center;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .payment-method .title {
+    margin-bottom: 12px;
+    color: #101828;
+    font-size: 14px;
+    line-height: 1.42857;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .payment-method .grid__inner {
+    --pxl-spacing-inline: 10px;
+    --pxl-spacing-block: 10px;
+}
+
+.woocommerce-cart .cart-collaterals .cart_totals .payment-method .grid__inner img {
+    width: 45px;
+    height: 31px;
+    border: thin solid #D9D9D9;
+    border-radius: 2.5px;
+}
+
+/* Cart Testimonials */
+.woocommerce-cart .cart-collaterals .cart-testimonials {
+    padding: 32px 32px 46px;
+    background: linear-gradient(134deg, #FFCBB1 25.62%, #EBA2A2 100%);
+    border-radius: 20px;
+}
+
+@media (max-width: 767px) {
+    .woocommerce-cart .cart-collaterals .cart-testimonials {
+        padding: 30px 15px;
+    }
+}
+
+.woocommerce-cart .cart-collaterals .cart-testimonials .testimonial .header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: space-between;
+    margin-bottom: 42px;
+}
+
+.woocommerce-cart .cart-collaterals .cart-testimonials .testimonial .icon {
+    color: #FFF;
+}
+
+.woocommerce-cart .cart-collaterals .cart-testimonials .testimonial .rating {
+    display: flex;
+    gap: 5px;
+    color: #FD5900;
+}
+
+.woocommerce-cart .cart-collaterals .cart-testimonials .testimonial .content {
+    color: #1F1F1F;
+    font-family: var(--font-primary);
+    letter-spacing: -0.32px;
+    margin-bottom: 32px;
+}
+
+.woocommerce-cart .cart-collaterals .cart-testimonials .testimonial .user {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.woocommerce-cart .cart-collaterals .cart-testimonials .testimonial .user-avt {
+    --pxl-box-size: 42px;
+    width: var(--pxl-box-size);
+    min-width: var(--pxl-box-size);
+    height: var(--pxl-box-size);
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.woocommerce-cart .cart-collaterals .cart-testimonials .testimonial .user-name {
+    color: #000;
+    font-weight: 500;
+}
+
+.woocommerce-cart .cart-collaterals .swiper-navigation {
+    position: absolute;
+    right: 32px;
+    bottom: 32px;
+    top: auto;
+    left: auto;
+    justify-content: end;
+    transform: translateY(0);
+    width: fit-content;
+    gap: 16px;
+}
+
+.woocommerce-cart .cart-collaterals .swiper-navigation .pxl-swiper-button {
+    --pxl-box-size: auto;
+    border: none;
+    background-color: transparent;
+}
+
+/* === WP BLOCK CART === */
+.woocommerce-cart .wp-block-woocommerce-cart .wc-block-cart {
+    margin: 0;
+    padding: 0;
+}
+
+.woocommerce-cart .wp-block-woocommerce-cart .wc-block-cart .wc-block-components-main {
+    flex: 1 0 100%;
+    max-width: 1300px;
+    padding: 0;
+    margin: 0;
+}
+
+.woocommerce-cart .wp-block-woocommerce-cart .wc-block-cart .wc-block-components-sidebar {
+    flex: 1 0 100%;
+    max-width: 653px;
+    padding: 46px 35px 67px 60px;
+    margin: 0;
+    background-color: var(--color-tertiary);
+}
+
+.woocommerce-cart .wp-block-woocommerce-cart .wc-block-cart .wc-block-components-sidebar .wc-block-components-totals-wrapper {
+    padding-block: 15px;
+    border-bottom: thin solid rgba(255, 255, 255, 0.17);
+}
+
+.woocommerce-cart .wp-block-woocommerce-cart .wc-block-cart .wc-block-components-sidebar .wc-block-components-totals-wrapper .wc-block-components-totals-coupon {
+    padding: 0;
+    color: #FFF;
+    font-family: var(--font-secondary);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -1px;
+}
+
+.woocommerce-cart .wp-block-woocommerce-cart .wc-block-cart .wc-block-components-sidebar .wc-block-components-totals-wrapper #wc-block-components-totals-coupon__input-coupon {
+    padding: 0 15px;
+    line-height: 42px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* === CART EMPTY === */
+.cart-empty {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+}
+
+.cart-empty i {
+    font-size: 36px;
+}
+
+.cart-empty .button-cart-empty {
+    margin-top: 15px;
+    --pxl-background-color: #FFF;
+    border: thin solid #FD5900;
+    width: auto;
+    font-weight: 500;
+}
+
+.cart-empty .button-cart-empty:hover {
+    color: #FD5900;
+}
